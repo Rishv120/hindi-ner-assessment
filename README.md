@@ -1,5 +1,34 @@
 # Hindi Named Entity Recognition (NER) using Qwen2.5
 
+## Reproduction
+
+The experiments were conducted using Google Colab and Kaggle notebooks with a Tesla T4 GPU.
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Rishv120/hindi-ner-assessment.git
+   cd hindi-ner-assessment
+   ```
+
+2. Install the required libraries:
+   ```bash
+   pip install torch transformers peft datasets accelerate pandas numpy scikit-learn huggingface_hub
+   ```
+
+3. Open the main notebook:
+   `notebooks/Hindi_NER_Research_Assessment_Clean.ipynb`
+
+4. Configure access to the Hugging Face model and the required dataset.
+
+5. Run the notebook cells in order to reproduce preprocessing, baseline evaluation, LoRA fine-tuning, and held-out test evaluation.
+
+6. Open the ablation notebook:
+   `notebooks/Hindi_NER_Ablation_Evaluation_Clean.ipynb`
+
+   This contains the separate 10K training-subset experiment.
+
+**Note:** The notebooks document the experiments, but a fresh end-to-end reproduction has not been independently verified. GPU availability and access to the original training artifacts may be required.
+
 ## Project Overview
 
 This project explores Hindi Named Entity Recognition (NER) using a generative language model. It fine-tunes `Qwen/Qwen2.5-0.5B-Instruct` using LoRA to identify and extract named entities from Hindi text.
