@@ -94,9 +94,21 @@ Python, PyTorch, Hugging Face Transformers, PEFT, LoRA, Pandas, NumPy, and Sciki
 
 ## Research and Data Availability
 
-The dataset is based on AI4Bharat Naamapadam. Dataset redistribution and licensing are being reviewed before any processed dataset files are made public.
+### Fine-tuned Model
 
-The fine-tuned model is a LoRA adapter and requires the original base model to run.
+The fine-tuned LoRA adapter is available on Hugging Face:
+
+[Hindi NER — Qwen2.5-0.5B](https://huggingface.co/Rishv120/hindi-ner-qwen2.5-0.5b)
+
+The adapter requires the original base model, `Qwen/Qwen2.5-0.5B-Instruct`, to run.
+
+### Dataset
+
+The dataset reference is available here:
+
+[Hindi NER — Naamapadam](https://huggingface.co/datasets/Rishv120/hindi-ner-naamapadam)
+
+Dataset redistribution and licensing are still being reviewed. No processed dataset files are included in this public GitHub repository.
 
 ## Acknowledgements
 
