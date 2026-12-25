@@ -82,6 +82,28 @@ The main fine-tuned model was evaluated on all 867 held-out test examples.
 
 The measured inference time for the main model was approximately **11 minutes and 22 seconds** across the complete test set.
 
+### Error Analysis
+
+A manual analysis was conducted on 30 randomly selected sentences containing model errors, sampled from 707 unique error-containing sentences using random seed 42.
+
+| Error Category | Count |
+|---|---:|
+| False positives | 9 |
+| Wrong entity type / segmentation | 5 |
+| Entity boundary errors | 8 |
+| Missed entities | 2 |
+| Mixed errors | 4 |
+| Invalid JSON | 2 |
+| **Total** | **30** |
+
+**Key observations:**
+- False positives were the most frequent error category.
+- Entity boundary errors indicate difficulty identifying the exact span of an entity.
+- Wrong type and segmentation errors show confusion between entity categories or entity boundaries.
+- Two invalid JSON outputs reached the 192-token generation limit, suggesting possible output truncation.
+
+This analysis is based on a 30-example sample and is intended to provide qualitative insight into model behaviour, not a complete classification of all test errors.
+
 ## Repository Structure
 
 - `notebooks/` — Main assessment and ablation notebooks.
