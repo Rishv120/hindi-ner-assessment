@@ -1,0 +1,10 @@
+{
+  "completed": true,
+  "optimizer_steps": 1214,
+  "training_time_seconds": 2469.6584167419996,
+  "training_time_minutes": 41.16097361236666,
+  "best_validation_loss": 0.09733921317640667,
+  "final_validation_loss": 0.09737328849502314,
+  "peak_gpu_memory_gb": 11.383816719055176,
+  "gpu": "Tesla T4"
+}

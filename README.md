@@ -1,0 +1,103 @@
+# Hindi Named Entity Recognition (NER) using Qwen2.5
+
+## Project Overview
+
+This project explores Hindi Named Entity Recognition (NER) using a generative language model. It fine-tunes `Qwen/Qwen2.5-0.5B-Instruct` using LoRA to identify and extract named entities from Hindi text.
+
+The model identifies three entity categories:
+
+- **PER** — Person
+- **ORG** — Organization
+- **LOC** — Location
+
+The model generates structured JSON output containing the extracted entities.
+
+## Dataset
+
+- **Dataset:** AI4Bharat Naamapadam
+- **Language:** Hindi
+- **Training samples:** 19,423
+- **Validation samples:** 12,631
+- **Test samples:** 867
+- **Total samples:** 32,921
+
+The original test split was preserved for evaluation.
+
+## Methodology
+
+1. Dataset loading and preprocessing.
+2. Conversion of entity annotations into structured JSON targets.
+3. Prompt construction for generative NER.
+4. Baseline evaluation using the base model.
+5. Fine-tuning using LoRA.
+6. Evaluation on the held-out test set.
+7. Ablation experiment using a 10K training subset.
+8. Bootstrap confidence interval analysis and manual error analysis.
+
+**Training configuration:**
+- Base model: Qwen2.5-0.5B-Instruct
+- Fine-tuning: LoRA
+- LoRA rank: 8
+- LoRA alpha: 16
+- Learning rate: 2e-4
+- Epochs: 1
+- Effective batch size: 16
+- Precision: FP16
+
+## Results
+
+| Experiment | Overall F1 |
+|---|---:|
+| Base model (baseline) | 0.0770 |
+| Main fine-tuned model | 0.4812 |
+| 10K training ablation | 0.4842 |
+
+The main fine-tuned model was selected based on validation loss. The small difference between the main experiment and the ablation is not sufficient to conclude that the 10K subset performs better.
+
+### Main Model — Per-Class F1
+
+| Entity | F1 |
+|---|---:|
+| PER | 0.4717 |
+| ORG | 0.3931 |
+| LOC | 0.5747 |
+
+### Additional Evaluation
+
+- Baseline-to-main F1 improvement: **0.4042**
+- Bootstrap resamples: **2,000**
+- Bootstrap confidence interval: **0.3751–0.4303**
+- Invalid JSON outputs reduced from **31.26%** in the baseline to **0.81%** in the main model.
+
+## Repository Structure
+
+- `notebooks/` — Main assessment and ablation notebooks.
+- `baseline/` — Baseline metrics and prompt.
+- `evaluation/` — Fine-tuned evaluation and bootstrap results.
+- `ablation/` — Ablation metrics, configuration, and experiment notes.
+- `training/` — Training configuration, summaries, and logs.
+- `experiment_log.md` — Experiment history.
+- `final_results_summary.json` — Consolidated results.
+- `cleaning_report.json` and `cleaning_audit.json` — Dataset quality reports.
+- `tokenization_report.json` — Tokenization statistics.
+
+## Limitations
+
+- The ablation experiment was conducted separately after GPU quota limitations.
+- Only one training run was performed for each configuration; results may vary across random seeds.
+- The model is a small language model and may make entity-boundary, classification, or extraction errors.
+- The experiments were conducted in Colab and Kaggle environments; a fresh end-to-end reproduction has not yet been verified.
+
+## Technologies
+
+Python, PyTorch, Hugging Face Transformers, PEFT, LoRA, Pandas, NumPy, and Scikit-learn.
+
+## Research and Data Availability
+
+The dataset is based on AI4Bharat Naamapadam. Dataset redistribution and licensing are being reviewed before any processed dataset files are made public.
+
+The fine-tuned model is a LoRA adapter and requires the original base model to run.
+
+## Acknowledgements
+
+Thanks to AI4Bharat for providing the Naamapadam dataset and to the open-source Hugging Face ecosystem for the tools used in this project.

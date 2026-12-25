@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "parameters": 494032768,
+  "training_examples": 19423,
+  "validation_examples": 512,
+  "validation_selection": "Fixed 512-example validation subset",
+  "seed": 42,
+  "epochs": 1,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0002,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "precision": "FP16 base model",
+  "total_optimizer_steps": 1214,
+  "warmup_steps": 36,
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,5 @@
+{"step": 300, "validation_loss": 0.12766247481831905}
+{"step": 600, "validation_loss": 0.11735242225479957}
+{"step": 900, "validation_loss": 0.1036052129088898}
+{"step": 1200, "validation_loss": 0.09733921317640667}
+{"step": 1214, "validation_loss": 0.09737328849502314}

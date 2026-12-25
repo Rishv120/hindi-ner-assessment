@@ -1,0 +1,21 @@
+{
+  "train": {
+    "original": 985787,
+    "duplicates_removed": 22615,
+    "overlap_rows_removed": 559,
+    "malformed_rows_removed": 3729,
+    "final_rows": 958884
+  },
+  "validation": {
+    "original": 13460,
+    "duplicates_removed": 5,
+    "overlap_rows_removed": 357,
+    "malformed_rows_removed": 56,
+    "final_rows": 13042
+  },
+  "test": {
+    "original": 867,
+    "rows_removed": 0,
+    "final_rows": 867
+  }
+}

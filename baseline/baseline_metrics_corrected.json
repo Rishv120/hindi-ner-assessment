@@ -1,0 +1,47 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "test_rows": 867,
+  "matching": "Sentence-local exact entity text and type",
+  "normalization": "Unicode NFC and whitespace collapse",
+  "duplicates": "Counted as separate occurrences",
+  "invalid_json": {
+    "count": 271,
+    "percentage": 31.257208765859286,
+    "scored_as": "Zero predicted entities"
+  },
+  "malformed_gold_bio_transitions": 7,
+  "entity_metrics": {
+    "PER": {
+      "precision": 0.06584992343032159,
+      "recall": 0.05443037974683544,
+      "f1": 0.0595980595980596,
+      "TP": 43,
+      "FP": 610,
+      "FN": 747
+    },
+    "ORG": {
+      "precision": 0.07926829268292683,
+      "recall": 0.14857142857142858,
+      "f1": 0.10337972166998012,
+      "TP": 78,
+      "FP": 906,
+      "FN": 447
+    },
+    "LOC": {
+      "precision": 0.07391304347826087,
+      "recall": 0.05537459283387622,
+      "f1": 0.0633147113594041,
+      "TP": 34,
+      "FP": 426,
+      "FN": 580
+    },
+    "OVERALL": {
+      "precision": 0.07391511683357177,
+      "recall": 0.08035251425609125,
+      "f1": 0.07699950322901143,
+      "TP": 155,
+      "FP": 1942,
+      "FN": 1774
+    }
+  }
+}

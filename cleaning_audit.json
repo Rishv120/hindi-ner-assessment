@@ -1,0 +1,22 @@
+{
+  "original_rows": {
+    "train": 985787,
+    "validation": 13460,
+    "test": 867
+  },
+  "retained_rows": {
+    "train": 962613,
+    "validation": 13098,
+    "test": 867
+  },
+  "train_validation_overlap": 559,
+  "train_test_overlap": 16,
+  "validation_test_overlap": 357,
+  "three_way_overlap": 16,
+  "train_duplicate_rows": 22615,
+  "validation_duplicate_rows": 5,
+  "test_duplicate_rows_preserved": 3,
+  "train_conflicting_labels": 0,
+  "validation_conflicting_labels": 0,
+  "index_file": "/content/drive/MyDrive/Hindi_NER_Assessment/cleaning_indices.npz"
+}

@@ -1,0 +1,11 @@
+{
+  "max_length": 512,
+  "train_original": 20000,
+  "train_removed_long": 577,
+  "train_final": 19423,
+  "validation_original": 13042,
+  "validation_removed_long": 411,
+  "validation_final": 12631,
+  "prompt_tokens_masked": true,
+  "eos_included": true
+}

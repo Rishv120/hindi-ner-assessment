@@ -1,0 +1,20 @@
+{
+  "primary_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "primary_training_size": 19423,
+  "primary_checkpoint": 1200,
+  "primary_selection_basis": "Lowest observed validation loss",
+  "baseline_f1": 0.07699950322901143,
+  "main_finetuned_f1": 0.48123732251521295,
+  "ablation_10k_f1": 0.4841950502327861,
+  "main_validation_loss": 0.09733921317640667,
+  "ablation_validation_loss": 0.10370676557729232,
+  "main_training_minutes": 41.16097361236666,
+  "ablation_training_minutes": 21.36545254536668,
+  "main_test_invalid_json": 7,
+  "ablation_test_invalid_json": 8,
+  "main_bootstrap": "/content/drive/MyDrive/Hindi_NER_Assessment/evaluation/bootstrap_results.json",
+  "error_analysis": "/content/drive/MyDrive/Hindi_NER_Assessment/evaluation/error_analysis_30_classified.jsonl",
+  "ablation_predictions": "/content/drive/MyDrive/Hindi_NER_Assessment/ablation_10k/evaluation/predictions.jsonl",
+  "compute": "Colab Free Tesla T4 and Kaggle Free Tesla T4",
+  "paid_compute": false
+}

@@ -1,0 +1,78 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/Hindi_NER_Assessment/training_run/best_adapter",
+  "test_rows": 867,
+  "entity_metrics": {
+    "PER": {
+      "precision": 0.4592326139088729,
+      "recall": 0.48481012658227846,
+      "f1": 0.47167487684729065,
+      "TP": 383,
+      "FP": 451,
+      "FN": 407
+    },
+    "ORG": {
+      "precision": 0.3732876712328767,
+      "recall": 0.41523809523809524,
+      "f1": 0.3931469792605951,
+      "TP": 218,
+      "FP": 366,
+      "FN": 307
+    },
+    "LOC": {
+      "precision": 0.5829145728643216,
+      "recall": 0.5667752442996743,
+      "f1": 0.5747316267547481,
+      "TP": 348,
+      "FP": 249,
+      "FN": 266
+    },
+    "OVERALL": {
+      "precision": 0.47096774193548385,
+      "recall": 0.4919647485743909,
+      "f1": 0.48123732251521295,
+      "TP": 949,
+      "FP": 1066,
+      "FN": 980
+    }
+  },
+  "baseline_metrics": {
+    "PER": {
+      "precision": 0.06584992343032159,
+      "recall": 0.05443037974683544,
+      "f1": 0.0595980595980596,
+      "TP": 43,
+      "FP": 610,
+      "FN": 747
+    },
+    "ORG": {
+      "precision": 0.07926829268292683,
+      "recall": 0.14857142857142858,
+      "f1": 0.10337972166998012,
+      "TP": 78,
+      "FP": 906,
+      "FN": 447
+    },
+    "LOC": {
+      "precision": 0.07391304347826087,
+      "recall": 0.05537459283387622,
+      "f1": 0.0633147113594041,
+      "TP": 34,
+      "FP": 426,
+      "FN": 580
+    },
+    "OVERALL": {
+      "precision": 0.07391511683357177,
+      "recall": 0.08035251425609125,
+      "f1": 0.07699950322901143,
+      "TP": 155,
+      "FP": 1942,
+      "FN": 1774
+    }
+  },
+  "invalid_json_count": 7,
+  "invalid_json_percentage": 0.8073817762399077,
+  "inference_seconds": 682.2552270560009,
+  "gpu": "Tesla T4",
+  "matching": "Sentence-local exact text and type; NFC and whitespace normalization; duplicates counted"
+}
