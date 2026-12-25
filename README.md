@@ -1,5 +1,9 @@
 # Hindi Named Entity Recognition (NER) using Qwen2.5
 
+## Resume
+
+[View Resume (Google Drive)](https://drive.google.com/drive/folders/1fHe3VMT_7bYVwzXNxP1xN3OSBWnxC5)
+
 ## Reproduction
 
 The experiments were conducted using Google Colab and Kaggle notebooks with a Tesla T4 GPU.
@@ -177,3 +181,23 @@ Dataset redistribution and licensing are still being reviewed. No processed data
 ## Acknowledgements
 
 Thanks to AI4Bharat for providing the Naamapadam dataset and to the open-source Hugging Face ecosystem for the tools used in this project.
+
+## Research Resources and References
+
+1. **Naamapadam Dataset:** Mhaske et al. (2023). *Naamapadam: A Large-Scale Named Entity Annotated Data for Indic Languages.* Proceedings of ACL 2023.  
+   https://aclanthology.org/2023.acl-long.582/
+
+2. **Qwen2.5:** Qwen Team (2024). *Qwen2.5 Technical Report.*  
+   https://arxiv.org/abs/2412.15115
+
+3. **LoRA:** Hu et al. (2021). *LoRA: Low-Rank Adaptation of Large Language Models.*  
+   https://arxiv.org/abs/2106.09685
+
+4. **Hugging Face Transformers:** Documentation for model loading, tokenization, and training.  
+   https://huggingface.co/docs/transformers
+
+5. **Hugging Face PEFT:** Documentation for parameter-efficient fine-tuning and LoRA adapters.  
+   https://huggingface.co/docs/peft
+
+6. **AI4Bharat Naamapadam:** Original dataset repository.  
+   https://huggingface.co/datasets/ai4bharat/naamapadam
