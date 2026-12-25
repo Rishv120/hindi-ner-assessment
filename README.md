@@ -69,6 +69,19 @@ The main fine-tuned model was selected based on validation loss. The small diffe
 - Bootstrap confidence interval: **0.3751–0.4303**
 - Invalid JSON outputs reduced from **31.26%** in the baseline to **0.81%** in the main model.
 
+### Inference Performance
+
+The main fine-tuned model was evaluated on all 867 held-out test examples.
+
+| Metric | Result |
+|---|---:|
+| Test examples | 867 |
+| Total inference time | 682.26 seconds |
+| Total time (minutes) | 11.37 minutes |
+| Average time per example | 0.787 seconds |
+
+The measured inference time for the main model was approximately **11 minutes and 22 seconds** across the complete test set.
+
 ## Repository Structure
 
 - `notebooks/` — Main assessment and ablation notebooks.
