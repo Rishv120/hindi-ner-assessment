@@ -2,7 +2,7 @@
 
 ## Resume
 
-[View Resume (Google Drive)](https://drive.google.com/drive/folders/1fHe3VMT_7bYVwzXNxP1xN3OSBWnxC5)
+[View Resume](https://drive.google.com/drive/folders/1fHe3VMT_7bYVwzXNxP1xN3OSBWnxC5Yo?usp=sharing)
 
 ## Reproduction
 
